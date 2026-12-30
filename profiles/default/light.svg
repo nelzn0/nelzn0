@@ -32,21 +32,14 @@
   <rect class="gitascii-canvas-bg" width="800" height="1152" fill="#ffffff" rx="0" />
 
   
+  
     <g transform="translate(52, 64)" id="widget-widget_1791583618293">
 
       
       
       
       
-      <svg
-  xmlns="http://www.w3.org/2000/svg"
-  id="widget_1791583618293"
-  width="696"
-  height="696"
-  viewBox="0 0 520 500"
-  preserveAspectRatio="xMidYMid meet"
-  fill="none"
->
+      <svg xmlns="http://www.w3.org/2000/svg" id="widget_1791583618293" width="696" height="696" viewBox="0 0 520 500" preserveAspectRatio="xMidYMid meet" fill="none">
   <style>
     
     #widget_1791583618293 text {
@@ -146,8 +139,8 @@
     <text x="15" y="313"><tspan fill="#1f3448">│</tspan> <tspan fill="#8b949e">05</tspan> <tspan fill="#58a6ff">born2beroot                                  </tspan> <tspan fill="#ffbd2e">★ 0</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="330"><tspan fill="#1f3448">│</tspan>                                                                  <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="347"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff" font-weight="bold">LANGUAGES</tspan>                                                        <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="364"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">C                                   </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  3%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="381"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Makefile                            </tspan> [<tspan fill="#39c5cf"></tspan><tspan fill="#8b949e">──────────────────</tspan>] <tspan fill="#39c5cf">  1%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="364"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">C                                   </tspan> [<tspan fill="#39c5cf"></tspan><tspan fill="#8b949e">──────────────────</tspan>] <tspan fill="#39c5cf">  2%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="381"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Makefile                            </tspan> [<tspan fill="#39c5cf"></tspan><tspan fill="#8b949e">──────────────────</tspan>] <tspan fill="#39c5cf">  2%</tspan>   <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="398"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Python                              </tspan> [<tspan fill="#39c5cf"></tspan><tspan fill="#8b949e">──────────────────</tspan>] <tspan fill="#39c5cf">  1%</tspan>   <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="415"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Shell                               </tspan> [<tspan fill="#39c5cf"></tspan><tspan fill="#8b949e">──────────────────</tspan>] <tspan fill="#39c5cf">  1%</tspan>   <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="432"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">GLSL                                </tspan> [<tspan fill="#39c5cf"></tspan><tspan fill="#8b949e">──────────────────</tspan>] <tspan fill="#39c5cf">  0%</tspan>   <tspan fill="#1f3448">│</tspan></text>
@@ -176,10 +169,10 @@
     <text x="15" y="313"><tspan fill="#1f3448">│</tspan> <tspan fill="#8b949e">05</tspan> <tspan fill="#58a6ff">born2beroot                                  </tspan> <tspan fill="#ffbd2e">★ 0</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="330"><tspan fill="#1f3448">│</tspan>                                                                  <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="347"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff" font-weight="bold">LANGUAGES</tspan>                                                        <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="364"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">C                                   </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  6%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="381"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Makefile                            </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  3%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="398"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Python                              </tspan> [<tspan fill="#39c5cf"></tspan><tspan fill="#8b949e">──────────────────</tspan>] <tspan fill="#39c5cf">  3%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="415"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Shell                               </tspan> [<tspan fill="#39c5cf"></tspan><tspan fill="#8b949e">──────────────────</tspan>] <tspan fill="#39c5cf">  1%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="364"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">C                                   </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  4%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="381"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Makefile                            </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  4%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="398"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Python                              </tspan> [<tspan fill="#39c5cf"></tspan><tspan fill="#8b949e">──────────────────</tspan>] <tspan fill="#39c5cf">  2%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="415"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Shell                               </tspan> [<tspan fill="#39c5cf"></tspan><tspan fill="#8b949e">──────────────────</tspan>] <tspan fill="#39c5cf">  2%</tspan>   <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="432"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">GLSL                                </tspan> [<tspan fill="#39c5cf"></tspan><tspan fill="#8b949e">──────────────────</tspan>] <tspan fill="#39c5cf">  1%</tspan>   <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="449"><tspan fill="#1f3448">│</tspan>                                                                  <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="466"><tspan fill="#1f3448">│</tspan> <tspan fill="#39c5cf">@nelzn0</tspan><tspan fill="#8b949e">:~$</tspan> <tspan class="cursor" fill="#39c5cf">█</tspan>                                                     <tspan fill="#1f3448">│</tspan></text>
@@ -206,10 +199,10 @@
     <text x="15" y="313"><tspan fill="#1f3448">│</tspan> <tspan fill="#8b949e">05</tspan> <tspan fill="#58a6ff">born2beroot                                  </tspan> <tspan fill="#ffbd2e">★ 0</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="330"><tspan fill="#1f3448">│</tspan>                                                                  <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="347"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff" font-weight="bold">LANGUAGES</tspan>                                                        <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="364"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">C                                   </tspan> [<tspan fill="#39c5cf">##</tspan><tspan fill="#8b949e">────────────────</tspan>] <tspan fill="#39c5cf">  9%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="381"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Makefile                            </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  4%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="398"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Python                              </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  4%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="415"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Shell                               </tspan> [<tspan fill="#39c5cf"></tspan><tspan fill="#8b949e">──────────────────</tspan>] <tspan fill="#39c5cf">  2%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="364"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">C                                   </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  7%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="381"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Makefile                            </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  7%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="398"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Python                              </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  3%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="415"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Shell                               </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  3%</tspan>   <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="432"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">GLSL                                </tspan> [<tspan fill="#39c5cf"></tspan><tspan fill="#8b949e">──────────────────</tspan>] <tspan fill="#39c5cf">  1%</tspan>   <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="449"><tspan fill="#1f3448">│</tspan>                                                                  <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="466"><tspan fill="#1f3448">│</tspan> <tspan fill="#39c5cf">@nelzn0</tspan><tspan fill="#8b949e">:~$</tspan> <tspan class="cursor" fill="#39c5cf">█</tspan>                                                     <tspan fill="#1f3448">│</tspan></text>
@@ -236,11 +229,11 @@
     <text x="15" y="313"><tspan fill="#1f3448">│</tspan> <tspan fill="#8b949e">05</tspan> <tspan fill="#58a6ff">born2beroot                                  </tspan> <tspan fill="#ffbd2e">★ 0</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="330"><tspan fill="#1f3448">│</tspan>                                                                  <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="347"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff" font-weight="bold">LANGUAGES</tspan>                                                        <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="364"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">C                                   </tspan> [<tspan fill="#39c5cf">##</tspan><tspan fill="#8b949e">────────────────</tspan>] <tspan fill="#39c5cf"> 12%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="381"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Makefile                            </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  6%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="398"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Python                              </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  5%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="415"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Shell                               </tspan> [<tspan fill="#39c5cf"></tspan><tspan fill="#8b949e">──────────────────</tspan>] <tspan fill="#39c5cf">  3%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="432"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">GLSL                                </tspan> [<tspan fill="#39c5cf"></tspan><tspan fill="#8b949e">──────────────────</tspan>] <tspan fill="#39c5cf">  2%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="364"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">C                                   </tspan> [<tspan fill="#39c5cf">##</tspan><tspan fill="#8b949e">────────────────</tspan>] <tspan fill="#39c5cf">  9%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="381"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Makefile                            </tspan> [<tspan fill="#39c5cf">##</tspan><tspan fill="#8b949e">────────────────</tspan>] <tspan fill="#39c5cf">  9%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="398"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Python                              </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  4%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="415"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Shell                               </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  4%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="432"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">GLSL                                </tspan> [<tspan fill="#39c5cf"></tspan><tspan fill="#8b949e">──────────────────</tspan>] <tspan fill="#39c5cf">  1%</tspan>   <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="449"><tspan fill="#1f3448">│</tspan>                                                                  <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="466"><tspan fill="#1f3448">│</tspan> <tspan fill="#39c5cf">@nelzn0</tspan><tspan fill="#8b949e">:~$</tspan> <tspan class="cursor" fill="#39c5cf">█</tspan>                                                     <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="483"><tspan fill="#1f3448">└──────────────────────────────────────────────────────────────────┘</tspan></text>
@@ -266,10 +259,10 @@
     <text x="15" y="313"><tspan fill="#1f3448">│</tspan> <tspan fill="#8b949e">05</tspan> <tspan fill="#58a6ff">born2beroot                                  </tspan> <tspan fill="#ffbd2e">★ 0</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="330"><tspan fill="#1f3448">│</tspan>                                                                  <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="347"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff" font-weight="bold">LANGUAGES</tspan>                                                        <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="364"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">C                                   </tspan> [<tspan fill="#39c5cf">###</tspan><tspan fill="#8b949e">───────────────</tspan>] <tspan fill="#39c5cf"> 15%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="381"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Makefile                            </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  7%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="398"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Python                              </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  6%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="415"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Shell                               </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  3%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="364"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">C                                   </tspan> [<tspan fill="#39c5cf">##</tspan><tspan fill="#8b949e">────────────────</tspan>] <tspan fill="#39c5cf"> 11%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="381"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Makefile                            </tspan> [<tspan fill="#39c5cf">##</tspan><tspan fill="#8b949e">────────────────</tspan>] <tspan fill="#39c5cf"> 11%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="398"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Python                              </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  5%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="415"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Shell                               </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  5%</tspan>   <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="432"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">GLSL                                </tspan> [<tspan fill="#39c5cf"></tspan><tspan fill="#8b949e">──────────────────</tspan>] <tspan fill="#39c5cf">  2%</tspan>   <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="449"><tspan fill="#1f3448">│</tspan>                                                                  <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="466"><tspan fill="#1f3448">│</tspan> <tspan fill="#39c5cf">@nelzn0</tspan><tspan fill="#8b949e">:~$</tspan> <tspan class="cursor" fill="#39c5cf">█</tspan>                                                     <tspan fill="#1f3448">│</tspan></text>
@@ -296,11 +289,11 @@
     <text x="15" y="313"><tspan fill="#1f3448">│</tspan> <tspan fill="#8b949e">05</tspan> <tspan fill="#58a6ff">born2beroot                                  </tspan> <tspan fill="#ffbd2e">★ 0</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="330"><tspan fill="#1f3448">│</tspan>                                                                  <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="347"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff" font-weight="bold">LANGUAGES</tspan>                                                        <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="364"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">C                                   </tspan> [<tspan fill="#39c5cf">###</tspan><tspan fill="#8b949e">───────────────</tspan>] <tspan fill="#39c5cf"> 18%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="381"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Makefile                            </tspan> [<tspan fill="#39c5cf">##</tspan><tspan fill="#8b949e">────────────────</tspan>] <tspan fill="#39c5cf">  9%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="398"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Python                              </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  8%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="415"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Shell                               </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  4%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="432"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">GLSL                                </tspan> [<tspan fill="#39c5cf"></tspan><tspan fill="#8b949e">──────────────────</tspan>] <tspan fill="#39c5cf">  3%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="364"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">C                                   </tspan> [<tspan fill="#39c5cf">##</tspan><tspan fill="#8b949e">────────────────</tspan>] <tspan fill="#39c5cf"> 13%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="381"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Makefile                            </tspan> [<tspan fill="#39c5cf">##</tspan><tspan fill="#8b949e">────────────────</tspan>] <tspan fill="#39c5cf"> 13%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="398"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Python                              </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  6%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="415"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Shell                               </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  6%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="432"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">GLSL                                </tspan> [<tspan fill="#39c5cf"></tspan><tspan fill="#8b949e">──────────────────</tspan>] <tspan fill="#39c5cf">  2%</tspan>   <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="449"><tspan fill="#1f3448">│</tspan>                                                                  <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="466"><tspan fill="#1f3448">│</tspan> <tspan fill="#39c5cf">@nelzn0</tspan><tspan fill="#8b949e">:~$</tspan> <tspan class="cursor" fill="#39c5cf">█</tspan>                                                     <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="483"><tspan fill="#1f3448">└──────────────────────────────────────────────────────────────────┘</tspan></text>
@@ -326,11 +319,11 @@
     <text x="15" y="313"><tspan fill="#1f3448">│</tspan> <tspan fill="#8b949e">05</tspan> <tspan fill="#58a6ff">born2beroot                                  </tspan> <tspan fill="#ffbd2e">★ 0</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="330"><tspan fill="#1f3448">│</tspan>                                                                  <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="347"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff" font-weight="bold">LANGUAGES</tspan>                                                        <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="364"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">C                                   </tspan> [<tspan fill="#39c5cf">####</tspan><tspan fill="#8b949e">──────────────</tspan>] <tspan fill="#39c5cf"> 20%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="381"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Makefile                            </tspan> [<tspan fill="#39c5cf">##</tspan><tspan fill="#8b949e">────────────────</tspan>] <tspan fill="#39c5cf"> 10%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="398"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Python                              </tspan> [<tspan fill="#39c5cf">##</tspan><tspan fill="#8b949e">────────────────</tspan>] <tspan fill="#39c5cf">  9%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="415"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Shell                               </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  4%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="432"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">GLSL                                </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  3%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="364"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">C                                   </tspan> [<tspan fill="#39c5cf">###</tspan><tspan fill="#8b949e">───────────────</tspan>] <tspan fill="#39c5cf"> 16%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="381"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Makefile                            </tspan> [<tspan fill="#39c5cf">###</tspan><tspan fill="#8b949e">───────────────</tspan>] <tspan fill="#39c5cf"> 16%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="398"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Python                              </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  7%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="415"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Shell                               </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  7%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="432"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">GLSL                                </tspan> [<tspan fill="#39c5cf"></tspan><tspan fill="#8b949e">──────────────────</tspan>] <tspan fill="#39c5cf">  2%</tspan>   <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="449"><tspan fill="#1f3448">│</tspan>                                                                  <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="466"><tspan fill="#1f3448">│</tspan> <tspan fill="#39c5cf">@nelzn0</tspan><tspan fill="#8b949e">:~$</tspan> <tspan class="cursor" fill="#39c5cf">█</tspan>                                                     <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="483"><tspan fill="#1f3448">└──────────────────────────────────────────────────────────────────┘</tspan></text>
@@ -356,11 +349,11 @@
     <text x="15" y="313"><tspan fill="#1f3448">│</tspan> <tspan fill="#8b949e">05</tspan> <tspan fill="#58a6ff">born2beroot                                  </tspan> <tspan fill="#ffbd2e">★ 0</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="330"><tspan fill="#1f3448">│</tspan>                                                                  <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="347"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff" font-weight="bold">LANGUAGES</tspan>                                                        <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="364"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">C                                   </tspan> [<tspan fill="#39c5cf">####</tspan><tspan fill="#8b949e">──────────────</tspan>] <tspan fill="#39c5cf"> 23%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="381"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Makefile                            </tspan> [<tspan fill="#39c5cf">##</tspan><tspan fill="#8b949e">────────────────</tspan>] <tspan fill="#39c5cf"> 12%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="398"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Python                              </tspan> [<tspan fill="#39c5cf">##</tspan><tspan fill="#8b949e">────────────────</tspan>] <tspan fill="#39c5cf"> 10%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="415"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Shell                               </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  5%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="432"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">GLSL                                </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  3%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="364"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">C                                   </tspan> [<tspan fill="#39c5cf">###</tspan><tspan fill="#8b949e">───────────────</tspan>] <tspan fill="#39c5cf"> 18%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="381"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Makefile                            </tspan> [<tspan fill="#39c5cf">###</tspan><tspan fill="#8b949e">───────────────</tspan>] <tspan fill="#39c5cf"> 18%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="398"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Python                              </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  8%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="415"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Shell                               </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  8%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="432"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">GLSL                                </tspan> [<tspan fill="#39c5cf"></tspan><tspan fill="#8b949e">──────────────────</tspan>] <tspan fill="#39c5cf">  3%</tspan>   <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="449"><tspan fill="#1f3448">│</tspan>                                                                  <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="466"><tspan fill="#1f3448">│</tspan> <tspan fill="#39c5cf">@nelzn0</tspan><tspan fill="#8b949e">:~$</tspan> <tspan class="cursor" fill="#39c5cf">█</tspan>                                                     <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="483"><tspan fill="#1f3448">└──────────────────────────────────────────────────────────────────┘</tspan></text>
@@ -386,11 +379,11 @@
     <text x="15" y="313"><tspan fill="#1f3448">│</tspan> <tspan fill="#8b949e">05</tspan> <tspan fill="#58a6ff">born2beroot                                  </tspan> <tspan fill="#ffbd2e">★ 0</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="330"><tspan fill="#1f3448">│</tspan>                                                                  <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="347"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff" font-weight="bold">LANGUAGES</tspan>                                                        <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="364"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">C                                   </tspan> [<tspan fill="#39c5cf">#####</tspan><tspan fill="#8b949e">─────────────</tspan>] <tspan fill="#39c5cf"> 26%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="381"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Makefile                            </tspan> [<tspan fill="#39c5cf">##</tspan><tspan fill="#8b949e">────────────────</tspan>] <tspan fill="#39c5cf"> 13%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="398"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Python                              </tspan> [<tspan fill="#39c5cf">##</tspan><tspan fill="#8b949e">────────────────</tspan>] <tspan fill="#39c5cf"> 11%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="415"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Shell                               </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  6%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="432"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">GLSL                                </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  4%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="364"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">C                                   </tspan> [<tspan fill="#39c5cf">####</tspan><tspan fill="#8b949e">──────────────</tspan>] <tspan fill="#39c5cf"> 20%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="381"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Makefile                            </tspan> [<tspan fill="#39c5cf">####</tspan><tspan fill="#8b949e">──────────────</tspan>] <tspan fill="#39c5cf"> 20%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="398"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Python                              </tspan> [<tspan fill="#39c5cf">##</tspan><tspan fill="#8b949e">────────────────</tspan>] <tspan fill="#39c5cf">  9%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="415"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Shell                               </tspan> [<tspan fill="#39c5cf">##</tspan><tspan fill="#8b949e">────────────────</tspan>] <tspan fill="#39c5cf">  9%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="432"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">GLSL                                </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  3%</tspan>   <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="449"><tspan fill="#1f3448">│</tspan>                                                                  <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="466"><tspan fill="#1f3448">│</tspan> <tspan fill="#39c5cf">@nelzn0</tspan><tspan fill="#8b949e">:~$</tspan> <tspan class="cursor" fill="#39c5cf">█</tspan>                                                     <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="483"><tspan fill="#1f3448">└──────────────────────────────────────────────────────────────────┘</tspan></text>
@@ -416,11 +409,11 @@
     <text x="15" y="313"><tspan fill="#1f3448">│</tspan> <tspan fill="#8b949e">05</tspan> <tspan fill="#58a6ff">born2beroot                                  </tspan> <tspan fill="#ffbd2e">★ 0</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="330"><tspan fill="#1f3448">│</tspan>                                                                  <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="347"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff" font-weight="bold">LANGUAGES</tspan>                                                        <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="364"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">C                                   </tspan> [<tspan fill="#39c5cf">#####</tspan><tspan fill="#8b949e">─────────────</tspan>] <tspan fill="#39c5cf"> 29%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="381"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Makefile                            </tspan> [<tspan fill="#39c5cf">###</tspan><tspan fill="#8b949e">───────────────</tspan>] <tspan fill="#39c5cf"> 15%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="398"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Python                              </tspan> [<tspan fill="#39c5cf">##</tspan><tspan fill="#8b949e">────────────────</tspan>] <tspan fill="#39c5cf"> 13%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="415"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Shell                               </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  6%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="432"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">GLSL                                </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  4%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="364"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">C                                   </tspan> [<tspan fill="#39c5cf">####</tspan><tspan fill="#8b949e">──────────────</tspan>] <tspan fill="#39c5cf"> 22%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="381"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Makefile                            </tspan> [<tspan fill="#39c5cf">####</tspan><tspan fill="#8b949e">──────────────</tspan>] <tspan fill="#39c5cf"> 22%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="398"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Python                              </tspan> [<tspan fill="#39c5cf">##</tspan><tspan fill="#8b949e">────────────────</tspan>] <tspan fill="#39c5cf"> 10%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="415"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Shell                               </tspan> [<tspan fill="#39c5cf">##</tspan><tspan fill="#8b949e">────────────────</tspan>] <tspan fill="#39c5cf"> 10%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="432"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">GLSL                                </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  3%</tspan>   <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="449"><tspan fill="#1f3448">│</tspan>                                                                  <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="466"><tspan fill="#1f3448">│</tspan> <tspan fill="#39c5cf">@nelzn0</tspan><tspan fill="#8b949e">:~$</tspan> <tspan class="cursor" fill="#39c5cf">█</tspan>                                                     <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="483"><tspan fill="#1f3448">└──────────────────────────────────────────────────────────────────┘</tspan></text>
@@ -446,11 +439,11 @@
     <text x="15" y="313"><tspan fill="#1f3448">│</tspan> <tspan fill="#8b949e">05</tspan> <tspan fill="#58a6ff">born2beroot                                  </tspan> <tspan fill="#ffbd2e">★ 0</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="330"><tspan fill="#1f3448">│</tspan>                                                                  <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="347"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff" font-weight="bold">LANGUAGES</tspan>                                                        <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="364"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">C                                   </tspan> [<tspan fill="#39c5cf">######</tspan><tspan fill="#8b949e">────────────</tspan>] <tspan fill="#39c5cf"> 32%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="381"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Makefile                            </tspan> [<tspan fill="#39c5cf">###</tspan><tspan fill="#8b949e">───────────────</tspan>] <tspan fill="#39c5cf"> 16%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="398"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Python                              </tspan> [<tspan fill="#39c5cf">##</tspan><tspan fill="#8b949e">────────────────</tspan>] <tspan fill="#39c5cf"> 14%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="415"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Shell                               </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  7%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="432"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">GLSL                                </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  5%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="364"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">C                                   </tspan> [<tspan fill="#39c5cf">####</tspan><tspan fill="#8b949e">──────────────</tspan>] <tspan fill="#39c5cf"> 24%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="381"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Makefile                            </tspan> [<tspan fill="#39c5cf">####</tspan><tspan fill="#8b949e">──────────────</tspan>] <tspan fill="#39c5cf"> 24%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="398"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Python                              </tspan> [<tspan fill="#39c5cf">##</tspan><tspan fill="#8b949e">────────────────</tspan>] <tspan fill="#39c5cf"> 10%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="415"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Shell                               </tspan> [<tspan fill="#39c5cf">##</tspan><tspan fill="#8b949e">────────────────</tspan>] <tspan fill="#39c5cf"> 10%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="432"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">GLSL                                </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  3%</tspan>   <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="449"><tspan fill="#1f3448">│</tspan>                                                                  <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="466"><tspan fill="#1f3448">│</tspan> <tspan fill="#39c5cf">@nelzn0</tspan><tspan fill="#8b949e">:~$</tspan> <tspan class="cursor" fill="#39c5cf">█</tspan>                                                     <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="483"><tspan fill="#1f3448">└──────────────────────────────────────────────────────────────────┘</tspan></text>
@@ -476,11 +469,11 @@
     <text x="15" y="313"><tspan fill="#1f3448">│</tspan> <tspan fill="#8b949e">05</tspan> <tspan fill="#58a6ff">born2beroot                                  </tspan> <tspan fill="#ffbd2e">★ 0</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="330"><tspan fill="#1f3448">│</tspan>                                                                  <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="347"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff" font-weight="bold">LANGUAGES</tspan>                                                        <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="364"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">C                                   </tspan> [<tspan fill="#39c5cf">######</tspan><tspan fill="#8b949e">────────────</tspan>] <tspan fill="#39c5cf"> 35%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="381"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Makefile                            </tspan> [<tspan fill="#39c5cf">###</tspan><tspan fill="#8b949e">───────────────</tspan>] <tspan fill="#39c5cf"> 18%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="398"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Python                              </tspan> [<tspan fill="#39c5cf">###</tspan><tspan fill="#8b949e">───────────────</tspan>] <tspan fill="#39c5cf"> 15%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="415"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Shell                               </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  8%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="432"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">GLSL                                </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  5%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="364"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">C                                   </tspan> [<tspan fill="#39c5cf">#####</tspan><tspan fill="#8b949e">─────────────</tspan>] <tspan fill="#39c5cf"> 27%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="381"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Makefile                            </tspan> [<tspan fill="#39c5cf">#####</tspan><tspan fill="#8b949e">─────────────</tspan>] <tspan fill="#39c5cf"> 27%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="398"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Python                              </tspan> [<tspan fill="#39c5cf">##</tspan><tspan fill="#8b949e">────────────────</tspan>] <tspan fill="#39c5cf"> 11%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="415"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Shell                               </tspan> [<tspan fill="#39c5cf">##</tspan><tspan fill="#8b949e">────────────────</tspan>] <tspan fill="#39c5cf"> 11%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="432"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">GLSL                                </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  4%</tspan>   <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="449"><tspan fill="#1f3448">│</tspan>                                                                  <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="466"><tspan fill="#1f3448">│</tspan> <tspan fill="#39c5cf">@nelzn0</tspan><tspan fill="#8b949e">:~$</tspan> <tspan class="cursor" fill="#39c5cf">█</tspan>                                                     <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="483"><tspan fill="#1f3448">└──────────────────────────────────────────────────────────────────┘</tspan></text>
@@ -506,11 +499,11 @@
     <text x="15" y="313"><tspan fill="#1f3448">│</tspan> <tspan fill="#8b949e">05</tspan> <tspan fill="#58a6ff">born2beroot                                  </tspan> <tspan fill="#ffbd2e">★ 0</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="330"><tspan fill="#1f3448">│</tspan>                                                                  <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="347"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff" font-weight="bold">LANGUAGES</tspan>                                                        <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="364"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">C                                   </tspan> [<tspan fill="#39c5cf">#######</tspan><tspan fill="#8b949e">───────────</tspan>] <tspan fill="#39c5cf"> 38%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="381"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Makefile                            </tspan> [<tspan fill="#39c5cf">###</tspan><tspan fill="#8b949e">───────────────</tspan>] <tspan fill="#39c5cf"> 19%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="398"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Python                              </tspan> [<tspan fill="#39c5cf">###</tspan><tspan fill="#8b949e">───────────────</tspan>] <tspan fill="#39c5cf"> 16%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="415"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Shell                               </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  8%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="432"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">GLSL                                </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  5%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="364"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">C                                   </tspan> [<tspan fill="#39c5cf">#####</tspan><tspan fill="#8b949e">─────────────</tspan>] <tspan fill="#39c5cf"> 29%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="381"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Makefile                            </tspan> [<tspan fill="#39c5cf">#####</tspan><tspan fill="#8b949e">─────────────</tspan>] <tspan fill="#39c5cf"> 29%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="398"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Python                              </tspan> [<tspan fill="#39c5cf">##</tspan><tspan fill="#8b949e">────────────────</tspan>] <tspan fill="#39c5cf"> 12%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="415"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Shell                               </tspan> [<tspan fill="#39c5cf">##</tspan><tspan fill="#8b949e">────────────────</tspan>] <tspan fill="#39c5cf"> 12%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="432"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">GLSL                                </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  4%</tspan>   <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="449"><tspan fill="#1f3448">│</tspan>                                                                  <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="466"><tspan fill="#1f3448">│</tspan> <tspan fill="#39c5cf">@nelzn0</tspan><tspan fill="#8b949e">:~$</tspan> <tspan class="cursor" fill="#39c5cf">█</tspan>                                                     <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="483"><tspan fill="#1f3448">└──────────────────────────────────────────────────────────────────┘</tspan></text>
@@ -536,11 +529,11 @@
     <text x="15" y="313"><tspan fill="#1f3448">│</tspan> <tspan fill="#8b949e">05</tspan> <tspan fill="#58a6ff">born2beroot                                  </tspan> <tspan fill="#ffbd2e">★ 0</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="330"><tspan fill="#1f3448">│</tspan>                                                                  <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="347"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff" font-weight="bold">LANGUAGES</tspan>                                                        <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="364"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">C                                   </tspan> [<tspan fill="#39c5cf">#######</tspan><tspan fill="#8b949e">───────────</tspan>] <tspan fill="#39c5cf"> 41%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="381"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Makefile                            </tspan> [<tspan fill="#39c5cf">####</tspan><tspan fill="#8b949e">──────────────</tspan>] <tspan fill="#39c5cf"> 20%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="398"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Python                              </tspan> [<tspan fill="#39c5cf">###</tspan><tspan fill="#8b949e">───────────────</tspan>] <tspan fill="#39c5cf"> 18%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="415"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Shell                               </tspan> [<tspan fill="#39c5cf">##</tspan><tspan fill="#8b949e">────────────────</tspan>] <tspan fill="#39c5cf">  9%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="432"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">GLSL                                </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  6%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="364"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">C                                   </tspan> [<tspan fill="#39c5cf">######</tspan><tspan fill="#8b949e">────────────</tspan>] <tspan fill="#39c5cf"> 31%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="381"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Makefile                            </tspan> [<tspan fill="#39c5cf">######</tspan><tspan fill="#8b949e">────────────</tspan>] <tspan fill="#39c5cf"> 31%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="398"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Python                              </tspan> [<tspan fill="#39c5cf">##</tspan><tspan fill="#8b949e">────────────────</tspan>] <tspan fill="#39c5cf"> 13%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="415"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Shell                               </tspan> [<tspan fill="#39c5cf">##</tspan><tspan fill="#8b949e">────────────────</tspan>] <tspan fill="#39c5cf"> 13%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="432"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">GLSL                                </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  4%</tspan>   <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="449"><tspan fill="#1f3448">│</tspan>                                                                  <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="466"><tspan fill="#1f3448">│</tspan> <tspan fill="#39c5cf">@nelzn0</tspan><tspan fill="#8b949e">:~$</tspan> <tspan class="cursor" fill="#39c5cf">█</tspan>                                                     <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="483"><tspan fill="#1f3448">└──────────────────────────────────────────────────────────────────┘</tspan></text>
@@ -566,11 +559,11 @@
     <text x="15" y="313"><tspan fill="#1f3448">│</tspan> <tspan fill="#8b949e">05</tspan> <tspan fill="#58a6ff">born2beroot                                  </tspan> <tspan fill="#ffbd2e">★ 0</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="330"><tspan fill="#1f3448">│</tspan>                                                                  <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="347"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff" font-weight="bold">LANGUAGES</tspan>                                                        <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="364"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">C                                   </tspan> [<tspan fill="#39c5cf">########</tspan><tspan fill="#8b949e">──────────</tspan>] <tspan fill="#39c5cf"> 44%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="381"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Makefile                            </tspan> [<tspan fill="#39c5cf">####</tspan><tspan fill="#8b949e">──────────────</tspan>] <tspan fill="#39c5cf"> 22%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="398"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Python                              </tspan> [<tspan fill="#39c5cf">###</tspan><tspan fill="#8b949e">───────────────</tspan>] <tspan fill="#39c5cf"> 19%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="415"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Shell                               </tspan> [<tspan fill="#39c5cf">##</tspan><tspan fill="#8b949e">────────────────</tspan>] <tspan fill="#39c5cf">  9%</tspan>   <tspan fill="#1f3448">│</tspan></text>
-    <text x="15" y="432"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">GLSL                                </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  6%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="364"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">C                                   </tspan> [<tspan fill="#39c5cf">######</tspan><tspan fill="#8b949e">────────────</tspan>] <tspan fill="#39c5cf"> 33%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="381"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Makefile                            </tspan> [<tspan fill="#39c5cf">######</tspan><tspan fill="#8b949e">────────────</tspan>] <tspan fill="#39c5cf"> 33%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="398"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Python                              </tspan> [<tspan fill="#39c5cf">###</tspan><tspan fill="#8b949e">───────────────</tspan>] <tspan fill="#39c5cf"> 14%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="415"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">Shell                               </tspan> [<tspan fill="#39c5cf">###</tspan><tspan fill="#8b949e">───────────────</tspan>] <tspan fill="#39c5cf"> 14%</tspan>   <tspan fill="#1f3448">│</tspan></text>
+    <text x="15" y="432"><tspan fill="#1f3448">│</tspan> <tspan fill="#58a6ff">GLSL                                </tspan> [<tspan fill="#39c5cf">#</tspan><tspan fill="#8b949e">─────────────────</tspan>] <tspan fill="#39c5cf">  5%</tspan>   <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="449"><tspan fill="#1f3448">│</tspan>                                                                  <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="466"><tspan fill="#1f3448">│</tspan> <tspan fill="#39c5cf">@nelzn0</tspan><tspan fill="#8b949e">:~$</tspan> <tspan class="cursor" fill="#39c5cf">█</tspan>                                                     <tspan fill="#1f3448">│</tspan></text>
     <text x="15" y="483"><tspan fill="#1f3448">└──────────────────────────────────────────────────────────────────┘</tspan></text>
@@ -663,53 +656,7 @@
       
       
       
-      
-    <svg id="widget_1791583206960" width="400" height="96" viewBox="0 0 400 96" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <style>
-          #widget_1791583206960 .mc-font {
-            font-family: 'Minecraft', 'Courier New', monospace, sans-serif;
-            font-smooth: never;
-            -webkit-font-smoothing: none;
-          }
-          #widget_1791583206960 .header-text { fill: #ff55ff; font-weight: bold; font-size: 13px; text-shadow: 1px 1px 0 #3f153f; }
-          #widget_1791583206960 .title-text { fill: #ffffff; font-weight: bold; font-size: 13px; text-shadow: 1px 1px 0 #222222; }
-          #widget_1791583206960 .desc-text { fill: #aaaaaa; font-size: 10px; text-shadow: 1px 1px 0 #1a1a1a; }
-        </style>
-      </defs>
-
-      <g transform="translate(20, 14)">
-        <!-- Stepped Toast Frame -->
-        <rect class="anim-target" x="2" y="0" width="356" height="68" fill="#000000"  style="animation-delay: 0ms; transform-origin: center;" />
-        <rect class="anim-target" x="0" y="2" width="360" height="64" fill="#000000"  style="animation-delay: 40ms; transform-origin: center;" />
-        <rect class="anim-target" x="3" y="1" width="354" height="2" fill="#555555"  style="animation-delay: 80ms; transform-origin: center;" />
-        <rect class="anim-target" x="1" y="3" width="2" height="62" fill="#555555"  style="animation-delay: 120ms; transform-origin: center;" />
-        <rect class="anim-target" x="3" y="65" width="354" height="2" fill="#141414"  style="animation-delay: 160ms; transform-origin: center;" />
-        <rect class="anim-target" x="357" y="3" width="2" height="62" fill="#141414"  style="animation-delay: 200ms; transform-origin: center;" />
-        <rect class="anim-target" x="3" y="3" width="354" height="62" fill="#212121"  style="animation-delay: 240ms; transform-origin: center;" />
-
-        <!-- Icon Inset Slot -->
-        <g transform="translate(10, 18)">
-          <rect class="anim-target" x="0" y="0" width="32" height="32" fill="#141414"  style="animation-delay: 280ms; transform-origin: center;" />
-          <rect class="anim-target" x="1" y="1" width="30" height="30" fill="#1a1a1a"  style="animation-delay: 320ms; transform-origin: center;" />
-          
-        <g transform="translate(8, 8)">
-          <path class="anim-target" d="M8,0 L11,5 L16,8 L11,11 L8,16 L5,11 L0,8 L5,5 Z" fill="#e0f7fa" stroke="#006064" stroke-width="0.8"  style="animation-delay: 360ms; transform-origin: center;" />
-          <circle class="anim-target" cx="8" cy="8" r="3" fill="#80deea"  style="animation-delay: 400ms; transform-origin: center;" />
-          <circle class="anim-target" cx="8" cy="8" r="1.5" fill="#ffffff"  style="animation-delay: 440ms; transform-origin: center;" />
-        </g>
-      
-        </g>
-
-        <!-- Typography -->
-        <g transform="translate(50, 22)">
-          <text class="mc-font header-text anim-target" x="0" y="0" style="animation-delay: 480ms; transform-origin: center;">Challenge Complete!</text>
-          <text class="mc-font title-text anim-target" x="0" y="17" style="animation-delay: 520ms; transform-origin: center;">[The Ultimate Contributor]</text>
-          <text class="mc-font desc-text anim-target" x="0" y="32" style="animation-delay: 560ms; transform-origin: center;">Craft over 141 commits &amp; contributions</text>
-        </g>
-      </g>
-    </svg>
-  
+      <svg width="400" height="96" viewBox="0 0 640 96" xmlns="http://www.w3.org/2000/svg"><title>Milestone Marker</title><path class="anim-target" d="M20 6H610V14H632V76H610V87H20V79H6V14H20Z" fill="#715027" style="animation-delay: 0ms; transform-origin: center;" /><path class="anim-target" d="M22 12H606V20H625V71H605V81H22V73H13V21H22Z" fill="#202320" style="animation-delay: 75ms; transform-origin: center;" /><path class="anim-target" d="M34 20h16v17h12V20h16v29H67v9H46v-9H34Z" fill="#edbd53" style="animation-delay: 150ms; transform-origin: center;" /><path class="anim-target" d="M51 58h11v9h10v5H41v-5h10Z" fill="#b98b42" style="animation-delay: 225ms; transform-origin: center;" /><text class="anim-target" x="99" y="34" font-family="Consolas,monospace" font-weight="bold" font-size="15" fill="#b5eb76" style="animation-delay: 300ms; transform-origin: center;">Milestone Marker</text><text class="anim-target" x="99" y="65" font-family="Consolas,monospace" font-weight="bold" font-size="28" fill="#fbf4dc" style="animation-delay: 375ms; transform-origin: center;">0</text><text class="anim-target" x="267" y="63" font-family="Consolas,monospace" font-weight="bold" font-size="16" fill="#fbf4dc" style="animation-delay: 450ms; transform-origin: center;">STARS EARNED</text><text class="anim-target" x="455" y="34" font-family="Consolas,monospace" font-weight="bold" font-size="12" fill="#d8d0bd" style="animation-delay: 525ms; transform-origin: center;">@nelzn0</text></svg>
   
     </g>
   
@@ -750,7 +697,7 @@
       <rect x="0" y="0" width="800" height="48" fill="url(#winxp-tb-grad-winxp-taskbar-widget_1791584058233)" />
       <line x1="0" y1="0" x2="800" y2="0" stroke="#529bf7" stroke-width="1.5" />
 
-      <!-- Iconic Green Start Button -->
+      
       <g transform="translate(0, 0)">
         <path d="M 0 0 L 105 0 Q 118 0 120 24 Q 118 48 105 48 L 0 48 Z" fill="url(#winxp-start-grad-winxp-taskbar-widget_1791584058233)" />
 
@@ -766,7 +713,7 @@
         </text>
       </g>
 
-      <!-- Quick Launch Toolbar -->
+      
       <g transform="translate(130, 8)">
         <line x1="0" y1="4" x2="0" y2="28" stroke="#1d4ed8" stroke-width="1" />
         <line x1="1" y1="4" x2="1" y2="28" stroke="#60a5fa" stroke-width="1" />
@@ -778,7 +725,7 @@
         <polygon points="66,11 72,15 66,19" fill="#ffffff" />
       </g>
 
-      <!-- Running Task Windows Buttons (Active Tabs) -->
+      
       <g transform="translate(225, 6)">
         <rect x="0" y="0" width="165" height="34" rx="3" fill="#1e40af" stroke="#3b82f6" stroke-width="1.5" />
         <circle cx="16" cy="17" r="6" fill="#22c55e" />
@@ -793,7 +740,7 @@
         </text>
       </g>
 
-      <!-- System Notification Tray (Bottom Right) -->
+      
       <g transform="translate(655, 0)">
         <path d="M 12 0 L 145 0 L 145 48 L 0 48 Q 8 24 12 0 Z" fill="url(#winxp-tray-grad-winxp-taskbar-widget_1791584058233)" />
         <line x1="12" y1="0" x2="145" y2="0" stroke="#3b82f6" stroke-width="1.5" />
@@ -835,65 +782,15 @@
             <rect class="typewriter-target" x="0" y="0" width="0" height="288" />
           </clipPath>
           <g clip-path="url(#typewriter-clip-widget_1791583189842-14)">
-            
-    <svg id="widget_1791583189842" width="800" height="288" viewBox="0 0 800 288" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <style>
-          #widget_1791583189842 .mc-font {
-            font-family: 'Minecraft', 'Courier New', monospace, sans-serif;
-            font-smooth: never;
-            -webkit-font-smoothing: none;
-          }
-          #widget_1791583189842 .chat-line { font-size: 11px; }
-          #widget_1791583189842 .prompt-text { fill: #ffffff; font-size: 11.5px; }
-        </style>
-      </defs>
-
-      <!-- Chat Viewport HUD Background -->
-      <rect width="800" height="288" fill="rgba(8, 8, 12, 0.94)" rx="2" />
-
-      <!-- Chat Stream Messages -->
-      <g transform="translate(12, 22)">
-        
-              <g transform="translate(0, 0)">
-                <text class="mc-font chat-line" x="1" y="1"><tspan fill="#222222" >[Server] </tspan><tspan fill="#222222" >Player </tspan><tspan fill="#222222" >@nelzn0</tspan><tspan fill="#222222" > joined the game </tspan><tspan fill="#222222" >(Client: C)</tspan></text>
-                <text class="mc-font chat-line" x="0" y="0"><tspan fill="#aaaaaa" >[Server] </tspan><tspan fill="#ffff55" >Player </tspan><tspan fill="#55ff55" >@nelzn0</tspan><tspan fill="#ffff55" > joined the game </tspan><tspan fill="#aaaaaa" >(Client: C)</tspan></text>
-              </g>
-            
-              <g transform="translate(0, 26)">
-                <text class="mc-font chat-line" x="1" y="1"><tspan fill="#222222" >&lt;</tspan><tspan fill="#222222" >@nelzn0</tspan><tspan fill="#222222" >&gt; Merged PR #42 into </tspan><tspan fill="#222222" >codexion</tspan><tspan fill="#222222" >: &quot;Fix memory leak in production&quot;</tspan></text>
-                <text class="mc-font chat-line" x="0" y="0"><tspan fill="#ffffff" >&lt;</tspan><tspan fill="#55ff55" >@nelzn0</tspan><tspan fill="#ffffff" >&gt; Merged PR #42 into </tspan><tspan fill="#ffaa00" >codexion</tspan><tspan fill="#ffffff" >: &quot;Fix memory leak in production&quot;</tspan></text>
-              </g>
-            
-              <g transform="translate(0, 52)">
-                <text class="mc-font chat-line" x="1" y="1"><tspan fill="#222222" font-weight="bold">[Advancement] </tspan><tspan fill="#222222" font-weight="bold">@nelzn0 </tspan><tspan fill="#222222" font-weight="bold">has completed the challenge </tspan><tspan fill="#222222" font-weight="bold">[Polyglot Enchanter]</tspan></text>
-                <text class="mc-font chat-line" x="0" y="0"><tspan fill="#ff55ff" font-weight="bold">[Advancement] </tspan><tspan fill="#55ff55" font-weight="bold">@nelzn0 </tspan><tspan fill="#ffff55" font-weight="bold">has completed the challenge </tspan><tspan fill="#ff55ff" font-weight="bold">[Polyglot Enchanter]</tspan></text>
-              </g>
-            
-              <g transform="translate(0, 78)">
-                <text class="mc-font chat-line" x="1" y="1"><tspan fill="#222222" >[!] A wild Bug was slain by </tspan><tspan fill="#222222" >@nelzn0 </tspan><tspan fill="#222222" >using </tspan><tspan fill="#222222" >Strict Type Checking</tspan></text>
-                <text class="mc-font chat-line" x="0" y="0"><tspan fill="#ff5555" >[!] A wild Bug was slain by </tspan><tspan fill="#55ff55" >@nelzn0 </tspan><tspan fill="#ff5555" >using </tspan><tspan fill="#55ffff" >Strict Type Checking</tspan></text>
-              </g>
-            
-              <g transform="translate(0, 104)">
-                <text class="mc-font chat-line" x="1" y="1"><tspan fill="#222222" >[STAR] GitHub Star Event: </tspan><tspan fill="#222222" >17 players</tspan><tspan fill="#222222" > are now watching this repository!</tspan></text>
-                <text class="mc-font chat-line" x="0" y="0"><tspan fill="#55ffff" >[STAR] GitHub Star Event: </tspan><tspan fill="#ffaa00" >17 players</tspan><tspan fill="#55ffff" > are now watching this repository!</tspan></text>
-              </g>
-            
-              <g transform="translate(0, 130)">
-                <text class="mc-font chat-line" x="1" y="1"><tspan fill="#222222" >[System] Server uptime: 100% · Total Commits this season: </tspan><tspan fill="#222222" >141</tspan></text>
-                <text class="mc-font chat-line" x="0" y="0"><tspan fill="#aaaaaa" >[System] Server uptime: 100% · Total Commits this season: </tspan><tspan fill="#55ff55" >141</tspan></text>
-              </g>
-            
-      </g>
-
-      <!-- Bottom Chat Prompt Input Bar -->
-      <g transform="translate(10, 256)">
-        <rect x="0" y="0" width="780" height="22" fill="rgba(0, 0, 0, 0.75)" stroke="#3a3a3a" stroke-width="1" />
-        <text class="mc-font prompt-text" x="8" y="15">&gt; /deploy --branch main --env production<tspan fill="#55ff55">_</tspan></text>
-      </g>
-    </svg>
-  
+            <svg width="800" height="288" viewBox="0 0 640 155" xmlns="http://www.w3.org/2000/svg"><title>Project Log</title><defs><linearGradient id="widget_1791583189842leaf"><stop stop-color="#dbc291" /><stop offset=".12" stop-color="#f5e4bd" /><stop offset=".70" stop-color="#fff0cf" /><stop offset=".94" stop-color="#e1c79e" /><stop offset="1" stop-color="#a88a63" /></linearGradient><linearGradient id="widget_1791583189842verso"><stop stop-color="#95754f" /><stop offset=".08" stop-color="#e7cea7" /><stop offset=".42" stop-color="#fff0cc" /><stop offset="1" stop-color="#ecd5ae" /></linearGradient></defs>
+      <path d="M3 16Q164 -7 319 16Q479 -6 637 15V149Q471 132 329 153H311Q160 130 3 150Z" fill="#5c3027" stroke="#301f1d" stroke-width="4" />
+      <g transform="translate(0 9)" fill="#917350"><path d="M16 15Q175 -7 318 17V142Q203 120 16 139Z" /><path d="M322 17Q458 -7 623 15V139Q472 121 322 142Z" /></g><g transform="translate(0 7)" fill="#ceae84"><path d="M16 15Q175 -7 318 17V142Q203 120 16 139Z" /><path d="M322 17Q458 -7 623 15V139Q472 121 322 142Z" /></g><g transform="translate(0 5)" fill="#917350"><path d="M16 15Q175 -7 318 17V142Q203 120 16 139Z" /><path d="M322 17Q458 -7 623 15V139Q472 121 322 142Z" /></g><g transform="translate(0 3)" fill="#ceae84"><path d="M16 15Q175 -7 318 17V142Q203 120 16 139Z" /><path d="M322 17Q458 -7 623 15V139Q472 121 322 142Z" /></g>
+      <path d="M16 15Q175 -7 318 17V142Q203 120 16 139Z" fill="url(#widget_1791583189842leaf)" /><path d="M322 17Q458 -7 623 15V139Q472 121 322 142Z" fill="url(#widget_1791583189842verso)" />
+      <g stroke="#885d3e" fill="none" stroke-width="1.3"><path d="M310 32q10 5 19-1" /><path d="M310 53q10 5 19-1" /><path d="M310 74q10 5 19-1" /><path d="M310 95q10 5 19-1" /><path d="M310 116q10 5 19-1" /></g>
+      <g transform="translate(573 76)" opacity=".27" fill="none" stroke="#81613b"><path d="M0 37l8-8 6 1 7-11 6 2 9-18M2 40l12-7 6 2 7-8 7 2 9-10" /><path d="M2 43q10-25 24-21t16-20" stroke-dasharray="2 3" /><path d="m36 1 6 6m0-6-6 6" /></g>
+      <path d="M551 8l13 1v35l-7 -6 -6 5Z" fill="#31533a" />
+      <path d="M5 24v-7l16-2M633 24v-7l-13-2M5 132v13l16-2M633 134v11l-13-1" fill="none" stroke="#c29b59" stroke-width="4" />
+      <path d="M28 50Q161 39 299 51M343 51Q477 39 608 50" fill="none" stroke="#75583b" opacity=".12" /><path d="M28 66Q161 55 299 67M343 67Q477 55 608 66" fill="none" stroke="#75583b" opacity=".12" /><path d="M28 82Q161 71 299 83M343 83Q477 71 608 82" fill="none" stroke="#75583b" opacity=".12" /><path d="M28 98Q161 87 299 99M343 99Q477 87 608 98" fill="none" stroke="#75583b" opacity=".12" /><path d="M28 114Q161 103 299 115M343 115Q477 103 608 114" fill="none" stroke="#75583b" opacity=".12" /><text x="34" y="36" font-family="Consolas,monospace" font-weight="bold" font-size="19" fill="#413123">Project Log</text><text x="347" y="35" font-family="Consolas,monospace" font-weight="bold" font-size="12" fill="#31533a">FIELD NOTES</text><text x="37" y="58" font-family="Consolas,monospace" font-weight="bold" font-size="10" fill="#795b42">2026-11-12</text><text x="37" y="75" font-family="Consolas,monospace" font-weight="bold" font-size="15" fill="#322b24">codexion</text><text x="37" y="97" font-family="Consolas,monospace" font-weight="bold" font-size="10" fill="#795b42">2026-11-12</text><text x="37" y="114" font-family="Consolas,monospace" font-weight="bold" font-size="15" fill="#322b24">call-me-maybe</text><text x="348" y="58" font-family="Consolas,monospace" font-weight="bold" font-size="10" fill="#795b42">2026-11-12</text><text x="348" y="75" font-family="Consolas,monospace" font-weight="bold" font-size="15" fill="#322b24">Fly-in</text><text x="348" y="97" font-family="Consolas,monospace" font-weight="bold" font-size="10" fill="#795b42">2026-10-09</text><text x="348" y="114" font-family="Consolas,monospace" font-weight="bold" font-size="15" fill="#322b24">nelzn0</text><text x="281" y="129" font-family="Consolas,monospace" font-weight="bold" font-size="10" fill="#967b59">I</text><text x="595" y="129" font-family="Consolas,monospace" font-weight="bold" font-size="10" fill="#967b59">II</text></svg>
           </g>
         
   
